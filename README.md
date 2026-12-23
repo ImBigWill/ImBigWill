@@ -109,6 +109,7 @@ Then it's simple: just ship it, listen to clients, change and adapt, and push th
 |---|---|
 | [Lovable Gazelle](https://lovablegazelle.com/) | Marketing for the trades, built by a plumber. |
 | [Managed AI Agents](https://lovablegazelle.com/ai-agents/) | Your AI marketing team. Managed. |
+| [Namewrecker](https://namewrecker.com/) | Name your shit better. Your first idea probably sucks. Free and [open source](https://github.com/ImBigWill/namewrecker-plugin). |
 | [LG Pulse](https://lgpulse.com/) | Lovable Gazelle's newsletter on search, AI and marketing. |
 | [Ship for Brains](https://shipforbrains.dev/) | My podcast with Ryan Logan. WordPress, agents and building things. |
 | [Bralm](https://bralm.app/) | A breathing app for iPhone. Guided breathwork and calm stories. |

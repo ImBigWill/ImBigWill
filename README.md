@@ -13,7 +13,7 @@
   <a href="https://chat.lovablegazelle.com/book">Book a call</a>
 </p>
 
-Hi, I'm Will. I studied architecture, led 100+ engineers, and I'm a plumber. I build websites, apps and AI systems for the trades. I'm just a fucking builder at my core.
+Hey I'm Will (ImBigWill). I studied architecture at the University of Miami. Led 100+ engineers at WebDevStudios. I'm a plumber and agency owner.
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%">
